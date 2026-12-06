@@ -1,0 +1,27 @@
+# Local credentials, generated artifacts and manuscript reference.
+.env
+.env.*
+*.pdf
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+output/
+storage/
+cache/
+huggface_cache/
+log/
+*.log
+swanlog/
+trainer_output/
+unsloth_compiled_cache/
+*.safetensors
+*.pt
+*.pth
+assets/
+datasets/
+artifacts/
+runs/
+*.ckpt
+*.bin
+*.jsonl
